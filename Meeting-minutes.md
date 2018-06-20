@@ -1,4 +1,4 @@
-NiftyNet meeting---7th-august-2017
+[7th-august-2017](https://github.com/NifTK/NiftyNet/wiki/Niftynet-meeting-7th-august-2017)
 
 NiftyNet meeting---4th-september-2017
 
