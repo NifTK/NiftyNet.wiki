@@ -1,17 +1,17 @@
 [7th-august-2017](https://github.com/NifTK/NiftyNet/wiki/Niftynet-meeting-7th-august-2017)
 
-NiftyNet meeting---4th-september-2017
+[4th-september-2017](https://github.com/NifTK/NiftyNet/wiki/Niftynet-meeting-4th-september-2017)
 
-NiftyNet meeting---2nd-october-2017
+[2nd-october-2017](https://github.com/NifTK/NiftyNet/wiki/Niftynet-meeting-2nd-october-2017)
 
-NiftyNet meeting---6th-november-2017
+[6th-november-2017](https://github.com/NifTK/NiftyNet/wiki/Niftynet-meeting-6th-november-2017)
 
-NiftyNet meeting---4th-december-2017
+[4th-december-2017](https://github.com/NifTK/NiftyNet/wiki/Niftynet-meeting-4th-december-2017)
 
-NiftyNet meeting---5th-february-2018
+[5th-february-2018](https://github.com/NifTK/NiftyNet/wiki/Niftynet-meeting-5th-february-2018)
 
-NiftyNet meeting---5th-march-2018
+[5th-march-2018](https://github.com/NifTK/NiftyNet/wiki/Niftynet-meeting-5th-march-2018)
 
-NiftyNet meeting---9th-april-2018
+[9th-april-2018](https://github.com/NifTK/NiftyNet/wiki/Niftynet-meeting-9th-april-2018)
 
-NiftyNet meeting---14th-May-2018
+[14th-May-2018](https://github.com/NifTK/NiftyNet/wiki/Niftynet-meeting-14th-may-2018)
