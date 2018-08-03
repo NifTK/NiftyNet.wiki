@@ -13,7 +13,7 @@ You could also install the optional dependencies:
 pip install scikit-image
 pip install SimpleITK
 ```
-To verify the installation,`net_run --version` should return a version string`NiftyNet version 0.3.0+xxxx`.
+To verify the installation,`net_run --version` should return a version string`NiftyNet version x.x.x+xxxx`.
 
 ***
 > **Q:** How to export the meta-graph as a file after training a model?
