@@ -39,5 +39,9 @@ Note that if you run the network inside of NiftyNet, the meta file is not needed
 ***
 
 ***
-> **Q:** 
+> **Q:** Does the augmentation layer increase the number of training samples or just do random augmentation on existing samples and the total sample size remains the same?
 ***
+
+**A:** All random augmentation layers will be applied to each of the original samples, without generating new ones.  The number of training samples is always "batch_size x number of iterations x num_gpus".
+Please see the demo of visualising the augmented samples:
+https://github.com/NifTK/NiftyNet/blob/dev/demos/unet/U-Net_Demo.ipynb
