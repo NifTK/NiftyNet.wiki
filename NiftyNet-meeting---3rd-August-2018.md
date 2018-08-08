@@ -22,11 +22,16 @@ Goal is also to avoid code duplicating across applications (cf work on refactori
 
 ## Currently undergoing / Progress made
 * Feature visualisation engine - Felix + M
+* block-wise convolution - Felix
 * 2D Unet demo - Zach 
+* Compatibility with TF 1.8/1.9 - Wenqi
+* CRF demo - Wenqi
+* Evaluation docs - Carole
 * Config file double compatibility (yaml / ini) - Dzhosh
 * Logger test version
 * Callbacks - Wenqi to give demos on how to use
 * Function to skip iteration when nan are present
+* Making a FAQ list https://github.com/NifTK/NiftyNet/wiki/NiftyNet-FAQ
 
 ##  Action:
 
@@ -37,5 +42,9 @@ Goal is also to avoid code duplicating across applications (cf work on refactori
 * Evaluation - Separate discussion meeting
 
 ## Misc
-Information about release available on the GitHub repo
-Messaging for meetings... on Slack
+New group mailing list?
+ - Information about release available on the GitHub repo
+ - GitHub issue list/stackoverflow for general usage discussions
+ - Team messaging for meetings... on Slack
+
+Setup model zoo uploading workflow and licensing
