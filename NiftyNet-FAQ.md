@@ -45,3 +45,7 @@ Note that if you run the network inside of NiftyNet, the meta file is not needed
 **A:** All random augmentation layers will be applied to each of the original samples, without generating new ones.  The number of training samples is always "batch_size x number of iterations x num_gpus".
 Please see the demo of visualising the augmented samples:
 https://github.com/NifTK/NiftyNet/blob/dev/demos/unet/U-Net_Demo.ipynb.
+
+***
+> **Q:**  Error message: indices are out-of-bounds w.r.t. dense side with broadcasted shape when training 
+***
