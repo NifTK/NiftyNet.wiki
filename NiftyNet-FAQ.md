@@ -33,6 +33,8 @@ Note that if you run the network inside of NiftyNet, the meta file is not needed
 ***
 > **Q:** How to do cross-validation experiments with NiftyNet?
 ***
+**A:**
+An example is presented at https://github.com/NifTK/NiftyNet/issues/110.
 
 ***
 > **Q:** How to finetune a model downloaded from the model zoo?
