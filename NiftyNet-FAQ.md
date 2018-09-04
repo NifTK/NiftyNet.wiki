@@ -29,6 +29,8 @@ Note that if you run the network inside of NiftyNet, the meta file is not needed
 ***
 > **Q:** What are the configuration parameters -- `spatial_window_size`, `volume_padding_size`, `border`, `loss_border`, and their interactions?
 ***
+**A:**
+http://nbviewer.jupyter.org/gist/fepegar/1fb865494cb44ac043c3189ec415d411
 
 ***
 > **Q:** How to do cross-validation experiments with NiftyNet?
