@@ -6,6 +6,7 @@ Attendance: Wenqi L, Jorge C., Zach ER, Carole S.
 * New loss functions: Tavosky loss Mixture of Dice and Jaccard
 * Group normalisation 
 * Random affine on the fly
+* squeeze and excitation unit
 
 ## WIP
 * CSV reader still missing - 2 different situations:
@@ -19,7 +20,3 @@ Current problem: Appropriate matching by user for Subject ID
 
 * Brainstorming on batch norm problem 
   * Change of statistics due to differences in batch statistics
-
-
-
-
