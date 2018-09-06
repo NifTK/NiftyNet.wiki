@@ -1,6 +1,4 @@
-***
-> **Q:** How to install the latest version of NiftyNet with `pip` (a package manager for Python packages)?
-***
+**Q: How to install the latest version of NiftyNet with `pip` (a package manager for Python packages)?**
 
 **A:** The latest version is available at [the `dev` branch](https://github.com/NifTK/NiftyNet/tree/dev) of the GitHub repository.
 This could be installed with `pip` commands:
@@ -16,8 +14,8 @@ pip install SimpleITK
 To verify the installation,`net_run --version` should return a version string`NiftyNet version x.x.x+xxxx`.
 
 ***
-> **Q:** How to export the meta-graph as a file after training a model?
-***
+
+**Q: How to export the meta-graph as a file after training a model?**
 
 **A:** The meta-graph can be exported by adding a `tf.train.export_meta_graph` command after session initialisation
 https://github.com/NifTK/NiftyNet/blob/v0.3.0/niftynet/engine/application_driver.py#L402
@@ -27,29 +25,30 @@ and running `net_segment inference ...`
 Note that if you run the network inside of NiftyNet, the meta file is not needed since NiftyNet recreates the graph in Python code. If you are aiming to run the network outside of NiftyNet, the meta file exported should let you do that, but you will need to be careful to feed data that matches the preprocessing done by NiftyNet.
 
 ***
-> **Q:** What are the configuration parameters -- `spatial_window_size`, `volume_padding_size`, `border`, `loss_border`, and their interactions?
-***
+
+**Q: What are the configuration parameters -- `spatial_window_size`, `volume_padding_size`, `border`, `loss_border`, and their interactions?**
+
 **A:**
 http://nbviewer.jupyter.org/gist/fepegar/1fb865494cb44ac043c3189ec415d411
 
 ***
-> **Q:** How to do cross-validation experiments with NiftyNet?
-***
+
+**Q: How to do cross-validation experiments with NiftyNet?**
 **A:**
 An example is presented at https://github.com/NifTK/NiftyNet/issues/110.
 
 ***
-> **Q:** How to finetune a model downloaded from the model zoo?
-***
+
+**Q: How to finetune a model downloaded from the model zoo?**
 
 ***
-> **Q:** Does the augmentation layer increase the number of training samples or just do random augmentation on existing samples and the total sample size remains the same?
-***
+
+**Q: Does the augmentation layer increase the number of training samples or just do random augmentation on existing samples and the total sample size remains the same?**
 
 **A:** All random augmentation layers will be applied to each of the original samples, without generating new ones.  The number of training samples is always "batch_size x number of iterations x num_gpus".
 Please see the demo of visualising the augmented samples:
 https://github.com/NifTK/NiftyNet/blob/dev/demos/unet/U-Net_Demo.ipynb.
 
 ***
-> **Q:**  Error message: indices are out-of-bounds w.r.t. dense side with broadcasted shape when training 
-***
+
+**Q:  Error message: indices are out-of-bounds w.r.t. dense side with broadcasted shape when training**
