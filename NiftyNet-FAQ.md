@@ -52,3 +52,10 @@ https://github.com/NifTK/NiftyNet/blob/dev/demos/unet/U-Net_Demo.ipynb.
 ***
 
 **Q:  Error message: indices are out-of-bounds w.r.t. dense side with broadcasted shape when training**
+
+**Q: After the inference is done on the image, what's a good way of accessing the numpy version of the image ( since NiftyNet already converts ) and save it ?**
+
+**A:**
+https://github.com/NifTK/NiftyNet/issues/91
+
+***
