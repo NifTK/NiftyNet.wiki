@@ -56,6 +56,6 @@ It's in NIfTI format, one option would be using NiBabel (http://nipy.org/nibabel
 import nibabel
 numpy_array = nibabel.load_data('image.nii.gz').get_data()
 ```
-Shape of `numpy_array` is [width, height, depth, time, num_channels]
+Shape of `numpy_array` is [width, height, depth, time, num_channels].
 
 ***
