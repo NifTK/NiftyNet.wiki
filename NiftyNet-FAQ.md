@@ -51,6 +51,7 @@ https://github.com/NifTK/NiftyNet/blob/dev/demos/unet/U-Net_Demo.ipynb.
 
 
 #### Error message: indices are out-of-bounds w.r.t. dense side with broadcasted shape when training
+https://github.com/NifTK/NiftyNet/issues/8
 
 #### After the inference is done on the image, what's a good way of accessing the Numpy version of the image?
 It's in NIfTI format, one option would be using NiBabel (http://nipy.org/nibabel/nibabel_images.html#getting-the-image-data-the-easy-way):
