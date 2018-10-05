@@ -38,3 +38,6 @@ example config/notebook demo (Pritesh)
 
 #### - config file refactoring
 to follow up the progress (Dan, Dzhosh)
+
+#### - model zoo file storage and licensing
+permanent URLs for fetching the files, version control?, each entry should have a license (Fernando, Wenqi)
