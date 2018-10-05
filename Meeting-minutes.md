@@ -19,3 +19,5 @@
 [3rd-august-2018](https://github.com/NifTK/NiftyNet/wiki/NiftyNet-meeting---3rd-August-2018)
 
 [3rd-september-2018](https://github.com/NifTK/NiftyNet/wiki/NiftyNet-meeting---3rd-September-2018)
+
+[5th-october-2018](https://github.com/NifTK/NiftyNet/wiki/NiftyNet-meeting---5th-October-2018)
