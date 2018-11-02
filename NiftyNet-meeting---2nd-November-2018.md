@@ -9,6 +9,7 @@ Attending: Wenqi, Oeslle, Felix, Tom Va., Dzhoshkun, Jose, Carole, Tom V.
 ## Recent activities
 * RSNA poster
 * DL Workshop
+* Hackday
 
 
 
