@@ -10,8 +10,11 @@ To do
 ## Idea 2
 To do
 
-# Submitting Your Own Idea
+# Proposing Your Own Idea
 To do
 
 # Potential mentors
+To do
+
+# How to submit
 To do
