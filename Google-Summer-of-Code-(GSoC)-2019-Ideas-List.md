@@ -4,6 +4,8 @@ This is the list of ideas for students wishing to apply for [Google Summer of Co
 
 # Project Ideas
 
+Random thoughts are being collected in issue [#307](https://github.com/NifTK/NiftyNet/issues/307) and consolidated here.
+
 ## Idea 1
 To do
 
