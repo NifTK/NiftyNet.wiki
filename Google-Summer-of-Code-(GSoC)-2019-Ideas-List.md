@@ -20,7 +20,7 @@ This project aims to link NiftyNet to one of the open source data acquisition li
 
 **Difficulty level:** Medium
 
-**Potential Mentors:** Yipeng Hu
+**Potential Mentor(s):** Yipeng Hu
 
 
 # Proposing Your Own Idea
