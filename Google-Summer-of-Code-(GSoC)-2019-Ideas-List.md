@@ -10,7 +10,13 @@ Random thoughts are being collected in issue [#307](https://github.com/NifTK/Nif
 To do
 
 ## Idea 2
-To do
+**Streaming Interventional Data for Network Inference**
+**Project description:** 
+This project aims to link NiftyNet to one of the open source data acquisition libraries used in medical image guided interventions and surgeries, such as OpenIGTLink (openigtlink.org), such that machine learning models built in NiftyNet can be used, without substantially extra coding effort, with real-time acquired images, or other types of data such as spatial tracking. This enables applications such as medical procedure simulations and surgical guidance to utilise many readily available NiftyNet models.
+**Minimal programming language requirement:** Python
+**Difficulty level:** Medium
+**Potential Mentors:** Yipeng Hu
+
 
 # Proposing Your Own Idea
 To do
