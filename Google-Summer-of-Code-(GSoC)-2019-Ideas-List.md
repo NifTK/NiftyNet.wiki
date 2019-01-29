@@ -43,8 +43,5 @@ This project aims to link NiftyNet to one of the open source data acquisition li
 # Proposing Your Own Idea
 To do
 
-# Potential mentors
-To do
-
 # How to submit
 To do
