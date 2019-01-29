@@ -23,19 +23,19 @@ so that we can:
 
 **Difficulty level:** Easy/Medium
 
-**Potential Mentor(s):** Wenqi Li
+**Potential Mentor(s):** Wenqi Li - `wyli3873 at gmail.com`
 
 ## Project #2: Streaming Interventional Data for Network Inference
 
 **Project description:** 
 
-This project aims to link NiftyNet to one of the open source data acquisition libraries used in medical image guided interventions and surgeries, such as OpenIGTLink (openigtlink.org), such that machine learning models built in NiftyNet can be used, without substantially extra coding effort, with real-time acquired images, or other types of data such as spatial tracking. This enables applications such as medical procedure simulations and surgical guidance to utilise many readily available NiftyNet models.
+This project aims to link NiftyNet to one of the open source data acquisition libraries used in medical image guided interventions and surgeries, such as [OpenIGTLink](openigtlink.org), such that machine learning models built in NiftyNet can be used, without substantially extra coding effort, with real-time acquired images, or other types of data such as spatial tracking. This enables applications such as medical procedure simulations and surgical guidance to utilise many readily available NiftyNet models.
 
 **Minimal programming language requirement:** Python
 
 **Difficulty level:** Medium
 
-**Potential Mentor(s):** Yipeng Hu
+**Potential Mentor(s):** Yipeng Hu - `yipeng.hu at ucl.ac.uk`
 
 
 # Proposing Your Own Idea
@@ -44,4 +44,20 @@ You can apply with something completely different if you like. The best project 
 If you do want to suggest your own idea, please [discuss it](https://groups.google.com/forum/#!forum/niftynet) with us first, so we can determine if it is already been implemented, if it is enough work to constitute a summer's worth of coding, if it is not too much work, and if it is within the scope of our project.
 
 # How to submit
-To do
+The application process has several steps. Before contacting anybody verify that you are eligible, that is that you are enrolled as student, can work full-time on the project, etc. The next step is to contact the mentor of the project you are interested in. You have to convince her/him that you are the right person to get the job done. The next step is to work out more details and to contact us by providing the following information by email to: niftynet-team@googlegroups.com
+
+Your application should include the following information:
+* Contact information
+  *  Your name
+  *  A phone number
+  * An email address where we can reach you for daily communication
+* Experience
+   * Please list any experience you’ve had in software development, including relevant class projects, internships, undergraduate or graduate research, and/or contributions to open source projects. For each example, please include a brief description of the overall project along with the specific contributions you made and when you made them.
+* In addition to the above information, we are interested in concrete examples of your work, which may include:
+   * Sample code: please send an example of code you have written that you are proud of; be prepared to answer questions about it.
+   * Publications: if you have participated in undergraduate or graduate research, please include a copy of any relevant publications.
+   * Specialized skills: if you have experience/skills in particular areas that you believe would be useful to one of our projects, please let us know.
+   * Personal website: if you have a website that discusses your research or other projects, please include a link.
+   * References: names and contact information for people you have worked with who can recommend you.
+* Statement of intent
+   * In a paragraph or two, describe your interests and background. Please tell us which of the project ideas you are interested in and why you’d like to work on it. If you have a proposal for a project not included on our list, please describe the idea clearly and provide a motivation for the work and a timeline for how you plan to accomplish it.
