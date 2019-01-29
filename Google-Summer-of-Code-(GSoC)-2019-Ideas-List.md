@@ -6,8 +6,7 @@ This is the list of ideas for students wishing to apply for [Google Summer of Co
 
 Random thoughts are being collected in issue [#307](https://github.com/NifTK/NiftyNet/issues/307) and consolidated here.
 
-## Idea 1
-**[Integration of TensorFlow Hub for modular inference and transfer learning]**
+## Project #1: Integration of TensorFlow Hub for modular inference and transfer learning
 
 **Project description:**
 
@@ -26,8 +25,7 @@ so that we can:
 
 **Potential Mentor(s):** Wenqi Li
 
-## Idea 2
-**[Streaming Interventional Data for Network Inference]**
+## Project #2: Streaming Interventional Data for Network Inference
 
 **Project description:** 
 
@@ -41,7 +39,9 @@ This project aims to link NiftyNet to one of the open source data acquisition li
 
 
 # Proposing Your Own Idea
-To do
+You can apply with something completely different if you like. The best project for you is one you are interested in, and are knowledgeable about. That way, you will be the most successful in your project and have the most fun doing it, while we will be the most confident in your commitment and your ability to complete it.
+
+If you do want to suggest your own idea, please [discuss it](https://groups.google.com/forum/#!forum/niftynet) with us first, so we can determine if it is already been implemented, if it is enough work to constitute a summer's worth of coding, if it is not too much work, and if it is within the scope of our project.
 
 # How to submit
 To do
