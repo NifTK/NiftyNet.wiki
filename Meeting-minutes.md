@@ -23,3 +23,5 @@
 [5th-october-2018](https://github.com/NifTK/NiftyNet/wiki/NiftyNet-meeting---5th-October-2018)
 
 [2nd-november-2018](https://github.com/NifTK/NiftyNet/wiki/NiftyNet-meeting---2nd-November-2018)
+
+[1rs-feburary-2019](https://github.com/NifTK/NiftyNet/wiki/NiftyNet-dev-meeting---1st-February-2019)
