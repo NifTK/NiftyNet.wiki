@@ -37,6 +37,30 @@ This project aims to link NiftyNet to one of the open source data acquisition li
 
 **Potential Mentor(s):** Yipeng Hu - `yipeng.hu at ucl.ac.uk`
 
+## Project #3: Niftynet And The Model Zoo - Rework For The Next Generation of Deep Learning Applications
+
+**Project description:** 
+
+Niftynet is a powerful deep learning suite for the medical imaging field; we want to build on its success so far making it even easier to develop cutting-edge models and deploy them to the Model Zoo. Niftynet provides you with a suite of tools that help you develop networks based on TensorFlow and give you pre- and post-processing functionality to help you integrate your network with medical imaging data sources and databases.
+We intend to undergo a series of big improvements to the model building capability of Niftynet based on what we have learned from the model zoo thus far; our goal is to give model writers the means to create new applications with much less coding than before and to enable application writers to embed Niftynet networks into complex, interactive workflows.
+
+**Minimal programming language requirement:** Python
+
+**Difficulty level:** Medium
+
+**Potential Mentor(s):** Ben Murray - `benjamin.murray at kcl.ac.uk`
+
+## Project #4: NiftyNet and 3D Slicer: Integrate NiftyNet Into Slicer for Great Good
+
+**Project description:** 
+
+3D Slicer is a powerful open source tool for medical imaging informatics, image processing and 3D visualisation. It has a plugin architecture that allows integration of applications into Slicer and Slicer into applications, and our goal is to integrate Niftynet into Slicer so that Slicer can be used as the front end of a deep learning platform. Where possible, we'll leverage existing tools (such as deepinfer) to do some of the heavy lifting, so that we can focus on bringing Slicer users the capability to seamlessly train and validate models and visualise results without having to leave Slicer.
+
+**Minimal programming language requirement:** Python
+
+**Difficulty level:** Medium
+
+**Potential Mentor(s):** Ben Murray - `benjamin.murray at kcl.ac.uk`
 
 # Proposing Your Own Idea
 You can apply with something completely different if you like. The best project for you is one you are interested in, and are knowledgeable about. That way, you will be the most successful in your project and have the most fun doing it, while we will be the most confident in your commitment and your ability to complete it.
