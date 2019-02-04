@@ -50,7 +50,7 @@ We intend to undergo a series of big improvements to the model building capabili
 
 **Potential Mentor(s):** Ben Murray - `benjamin.murray at kcl.ac.uk`
 
-## Project #4: NiftyNet and 3D Slicer: Integrate NiftyNet Into Slicer for Great Good
+## Project #4: NiftyNet and 3D Slicer - Integrate NiftyNet Into Slicer for Great Good
 
 **Project description:** 
 
