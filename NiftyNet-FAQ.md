@@ -6,7 +6,7 @@
 * [Does the augmentation layer increase the number of training samples?](#does-the-augmentation-layer-increase-the-number-of-training-samples)
 * [Error message: indices are out-of-bounds w.r.t. dense side with broadcasted shape when training](#error-message-indices-are-out-of-bounds-wrt-dense-side-with-broadcasted-shape-when-training)
 * [After the inference is done on the image, what's a good way of accessing the numpy version of the image?](#after-the-inference-is-done-on-the-image-whats-a-good-way-of-accessing-the-numpy-version-of-the-image)
-
+* [Is gradient checkpoiting supported by NiftyNet?](#using-niftynet-with-gradient-checkpointing)
 
 #### How to install the latest version of NiftyNet with `pip` (a package manager for Python packages)?
 The latest version is available at [the `dev` branch](https://github.com/NifTK/NiftyNet/tree/dev) of the GitHub repository.
@@ -60,5 +60,11 @@ import nibabel
 numpy_array = nibabel.load_data('image.nii.gz').get_data()
 ```
 Shape of `numpy_array` is [width, height, depth, time, num_channels].
+
+#### Using NiftyNet with Gradient Checkpointing
+
+Integration of OpenAI's gradient checkpointing in NiftyNet was attempted twice (once here: [NiftyNet CMIClab repo](https://cmiclab.cs.ucl.ac.uk/CMIC/NiftyNet/blob/6c22f6cfd497b1c69e655738bc82e45f657679b9/niftynet/utilities/memory_saving_gradients.py), and again here: [NiftyNet fork](https://github.com/tvercaut/NiftyNet/commit/aac181f27c21ee87ebf51169cf6fb937f73cb7ad)). While it is technically possible, i.e., it's easy to find a suitable hook for monkey patching the gradient functions, the gradient checkpointing code is compatible with the version of Tensorflow used by NiftyNet, etc., none of the NiftyNet networks that were tested were amenable for automatic checkpoint extraction with gradient-checkpointing's memory-saving gradients. When using "speed" gradients, an exception is thrown saying that the operations that were identified as checkpoints lie inside a while loop.
+
+The upshot of this is, unless there are significant changes being made to the gradient-checkpointing code, there is no point in trying this again.
 
 ***
