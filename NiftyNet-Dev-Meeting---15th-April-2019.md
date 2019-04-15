@@ -7,6 +7,7 @@ Wenqi, Felix, Tom Va., Jorge, Pedro, Ben, Carole
 * Move towards more abstracted use
 * Need to integrate as much as possible existing feature recently developed 
 * Need for detailed "How to pages" with examples of actual code implementation for user-dependent features
+* Need to find ways to smooth learning curve for new adopters of NiftyNet
 * Need for combination of commented contrib systems with recent published applications - ALL to act on this
 
 # Currently developed features to be included 
@@ -31,7 +32,7 @@ Current assignment based on main developers of associated features.
 * CSV reader - Carole/Tom
    * exists as a module but still difficult to be used directly (need many modifications)
 
-## Handler
+## Handler - Tom
 * Performance based gradient adjustments
    * Learning rate decay
    * Early stopping performance based
@@ -69,7 +70,7 @@ Current assignment based on main developers of associated features.
 * Loading model from different graph - Tom
 * Event handler - Tom
 * Multi output - Carole
-* Custom placeholders
+* Custom placeholders - Tom
 
  
 
