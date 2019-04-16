@@ -27,3 +27,5 @@
 [1st-february-2019](https://github.com/NifTK/NiftyNet/wiki/NiftyNet-dev-meeting---1st-February-2019)
 
 [1st-march-2019](https://github.com/NifTK/NiftyNet/wiki/NiftyNet-Dev-Meeting---1st-March-2019)
+
+[15th-april-2019](https://github.com/NifTK/NiftyNet/wiki/NiftyNet-Dev-Meeting---15th-April-2019)
