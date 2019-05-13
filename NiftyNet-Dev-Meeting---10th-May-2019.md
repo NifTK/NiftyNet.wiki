@@ -64,3 +64,7 @@ Eric, Marta, Samuel, Stian, Felix, Wenqi, Dan, Pedro, Tom Ve. Marc, Jorge, Ben, 
 * 9.30 - 4pm
 * Goal integration of all recent features
 * Last half day - with Wenqi - More in depth discussion on refactorisation as API 
+
+Until then: everyone to indicate features to be included under
+[Project board for NN Hackathon](https://github.com/NifTK/NiftyNet/projects/1?add_cards_query=is%3Aopen)
+
