@@ -71,5 +71,6 @@ The upshot of this is, unless there are significant changes being made to the gr
 #### Connection error when accessing the model zoo
 Potentially this is related to SSL certification
 https://stackoverflow.com/a/42334357
-`export PYTHONHTTPSVERIFY=0; python net_download.py ...`
+
+As a quick fix: `export PYTHONHTTPSVERIFY=0; python net_download.py ...`
 ***
