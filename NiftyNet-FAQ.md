@@ -71,7 +71,4 @@ The upshot of this is, unless there are significant changes being made to the gr
 #### Connection error when accessing the model zoo
 Potentially this is related to SSL certification
 https://stackoverflow.com/a/42334357
-
-If you're using conda, 
-could try running `conda config --set ssl_verify false`.
 ***
