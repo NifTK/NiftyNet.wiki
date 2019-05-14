@@ -7,6 +7,7 @@
 * [Error message: indices are out-of-bounds w.r.t. dense side with broadcasted shape when training](#error-message-indices-are-out-of-bounds-wrt-dense-side-with-broadcasted-shape-when-training)
 * [After the inference is done on the image, what's a good way of accessing the numpy version of the image?](#after-the-inference-is-done-on-the-image-whats-a-good-way-of-accessing-the-numpy-version-of-the-image)
 * [Is gradient checkpoiting supported by NiftyNet?](#using-niftynet-with-gradient-checkpointing)
+* [`The NiftyNetExamples server is not running` error?](#connection-error-when-accessing-the-model-zoo)
 
 #### How to install the latest version of NiftyNet with `pip` (a package manager for Python packages)?
 The latest version is available at [the `dev` branch](https://github.com/NifTK/NiftyNet/tree/dev) of the GitHub repository.
@@ -67,4 +68,10 @@ Integration of OpenAI's gradient checkpointing in NiftyNet was attempted twice (
 
 The upshot of this is, unless there are significant changes being made to the gradient-checkpointing code, there is no point in trying this again.
 
+#### Connection error when accessing the model zoo
+Potentially this is related to SSL certification
+https://stackoverflow.com/a/42334357
+
+If you're using conda, 
+could try running `conda config --set ssl_verify false`.
 ***
