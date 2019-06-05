@@ -5,7 +5,7 @@ This page documents the various thoughts on improving NiftyNet configuration fil
 ## Sources
 
 Ini file design has been driven by two phases of thinking:
- * Work done to consider a move across to YAML, between January and June 2018
+ * Work done to consider a move across to YAML, between January and July 2018
  * Work done during the NiftyNet hackathon in June, 2019
 
 ### 2018
