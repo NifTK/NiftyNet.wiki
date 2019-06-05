@@ -15,7 +15,7 @@ The main issue for the January 2018 work is documented in issue [#166](../issues
 A number of feature points were considered for the NiftyNet hackathon held in June 2019 that could benefit from modifications to the config file format. These are discussed below and referenced by corresponding issues **(TBA)**.
 
 ## Discussion Points
- * [Replace ini with yaml](Config:-Replace-Ini-With-Yaml)
+ * [Replace ini with yaml] [Config:-Replace-Ini-With-Yaml]
    * Potentially provide mapping between yaml and json with automated conversion
  * Allow nested per-section config files
  * Reorganise file sections
