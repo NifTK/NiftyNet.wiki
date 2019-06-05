@@ -8,4 +8,4 @@ Ini file design has been driven by two phases of thinking:
  * Work done to consider a move across to YAML, around January 2018
  * Work done during the NiftyNet hackathon in June, 2019
 
-The main issue for the January 2018 work is documented in issue #166
+The main issue for the January 2018 work is documented in issue [#166](../issues/166)
