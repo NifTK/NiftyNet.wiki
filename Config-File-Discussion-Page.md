@@ -5,7 +5,11 @@ This page documents the various thoughts on improving NiftyNet configuration fil
 ## Sources
 
 Ini file design has been driven by two phases of thinking:
- * Work done to consider a move across to YAML, around January 2018
+ * Work done to consider a move across to YAML, between January and June 2018
  * Work done during the NiftyNet hackathon in June, 2019
 
-The main issue for the January 2018 work is documented in issue [#166](../issues/166)
+### 2018
+The main issue for the January 2018 work is documented in issue [#166](../issues/166). It is documented across issues in this repository and in the [cmiclab niftynet repository issues](https://cmiclab.cs.ucl.ac.uk/CMIC/NiftyNet/issues). As such, this page is gathering all the thinking together from the various issues to this section of the wiki.
+
+### 2019
+A number of feature points were considered for the NiftyNet hackathon held in June 2019 that could benefit from modifications to the config file format. These are discussed below and referenced by corresponding issues **(TBA)**.
