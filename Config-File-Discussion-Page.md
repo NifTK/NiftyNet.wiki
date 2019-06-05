@@ -13,3 +13,7 @@ The main issue for the January 2018 work is documented in issue [#166](../issues
 
 ### 2019
 A number of feature points were considered for the NiftyNet hackathon held in June 2019 that could benefit from modifications to the config file format. These are discussed below and referenced by corresponding issues **(TBA)**.
+
+##Discussion Points
+ * Replace ini with yaml
+ * Allow nested per-section config files
