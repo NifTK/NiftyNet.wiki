@@ -18,6 +18,6 @@ A number of feature points were considered for the NiftyNet hackathon held in Ju
  * [Replace ini with yaml](https://github.com/NifTK/NiftyNet/wiki/Config:-Replace-Ini-With-Yaml)
    * Potentially provide mapping between yaml and json with automated conversion
  * [Section-based config files](https://github.com/NifTK/NiftyNet/wiki/Config:-Section-Based-Config-Files)
- * Reorganise file sections
+ * [Config file refactors](https://github.com/NifTK/NiftyNet/wiki/Config-File-Refactors)
    * Move input-specific network fields to inputs
    * Add explicit input groups
