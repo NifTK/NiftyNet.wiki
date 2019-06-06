@@ -73,3 +73,28 @@ The benefit to such an approach is that one can have a dataset composed of a mix
 
 Currently, readers and reader groups are 'sort of' defined in the config file but there is a need for the application writer to correctly associate different inputs with a given reader. Adding a little verbosity to this part of the config should allow users and application writers to have more control over how inputs are combined into the datasets that are processed by NiftyNet.
 
+At the moment, the user can specify a named input group in the [APPLICATION] section of the config file in one of two ways
+This specifies a tuple of tensors associated with a reader.
+```
+[APPLICATION]
+images = image_t1, image_fl
+```
+This specifies a tensor with multiple channels
+```
+[APPLICATION]
+images = [image_t1, image_fl]
+```
+
+We can map inputs to tensors in more sophisticated ways, but to do so requires a more explicit representation of input groups that are more configurable.
+
+### Proposed feature points
+* The user can select a subset of channels from a volume
+* The user can treat input groups interchangeably with inputs
+* The user can explicitly specify sampling / partitioning to be shared between inputs
+* The user can create an input group by concatenating inputs
+
+### Proposed changes
+
+#### Add channel field to [image]
+Add a channel field that specifies that the user is only interested in specific channels from an image
+A
