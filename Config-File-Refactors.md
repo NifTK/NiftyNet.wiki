@@ -3,7 +3,6 @@ As a result of the June 19 Hackathon, a number of potential changes to the confi
 * [Add 'channel' keyword to inputs](#add-channel-keyword-to-inputs)
 * [Explicit input groups](#explicit-input-groups)
 
-<span style="color:red;">Testing</span>
 ## Move Preprocessing Fields from 'NETWORK' to each 'Input' section
 There is an assumption at present that the pre-processing fields are applied consistently across inputs, or at least that there is, in the application, conventions that some of the fields are applied to images and some to labels.
 
