@@ -4,9 +4,28 @@ Example:
 
 Before
 ```
+_application_config.ini_
 [image_input]
+path_to_search = /a/long/path
+filename_contains = t2
+filename_not_contains = ._
+spatial_window_size = (64, 64, 32)
 
+[NETWORK]
+name=vae
+decay = 1e-7
+reg_type = L2
+batch_size = 50
+normalisation = False
+whitening = False
+
+[TRAIN]
+...
+
+[INFERENCE]
+...
 ```
+
 
 This work appears to have been done already as part of [168-migrate-configuration-files-to-yaml](https://github.com/NifTK/NiftyNet/tree/168-migrate-configuration-files-to-yaml).
 
