@@ -54,5 +54,5 @@ filename_not_contains = ._
 spatial_window_size = (64, 64, 32)
 ```
 
-This work appears to have been done already as part of [168-migrate-configuration-files-to-yaml](https://github.com/NifTK/NiftyNet/tree/168-migrate-configuration-files-to-yaml).
+This work appears to have been done, at least in part, as part of [168-migrate-configuration-files-to-yaml](https://github.com/NifTK/NiftyNet/tree/168-migrate-configuration-files-to-yaml). _I'm not sure as of writing this page whether this branch extends that functionality to ini files, as in the above examples._
 
