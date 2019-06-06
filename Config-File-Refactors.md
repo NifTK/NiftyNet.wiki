@@ -1,5 +1,6 @@
 As a result of the June 19 Hackathon, a number of potential changes to the config file have been identified and should be considered for implementation:
 * Move preprocessing fields from 'NETWORK' to each 'Input' section
+* Add 'channel' keyword to inputs
 * More explicit input groups for readers
 
 
@@ -69,33 +70,7 @@ window_sampling = uniform
 The benefit to such an approach is that one can have a dataset composed of a mixture of un-preprocessed and preprocessed data and have them handled by different readers with different preprocessing steps. This is currently not possible.
 
 
-## More Explicit Input Groups for Readers
-
-Currently, readers and reader groups are 'sort of' defined in the config file but there is a need for the application writer to correctly associate different inputs with a given reader. Adding a little verbosity to this part of the config should allow users and application writers to have more control over how inputs are combined into the datasets that are processed by NiftyNet.
-
-At the moment, the user can specify a named input group in the [APPLICATION] section of the config file in one of two ways
-This specifies a tuple of tensors associated with a reader.
-```
-[APPLICATION]
-images = image_t1, image_fl
-```
-This specifies a tensor with multiple channels
-```
-[APPLICATION]
-images = [image_t1, image_fl]
-```
-
-We can map inputs to tensors in more sophisticated ways, but to do so requires a more explicit representation of input groups that are more configurable.
-
-### Proposed feature points
-* The user can select a subset of channels from a volume
-* The user can treat input groups interchangeably with inputs
-* The user can explicitly specify sampling / partitioning to be shared between inputs
-* The user can create an input group by concatenating inputs
-
-### Proposed changes
-
-#### Add channel field to [image]
+## Add channel field to [image]
 Add a channel field that specifies that the user is only interested in specific channels from an image. This allows a user to avoid preprocessing steps on data that will not be used in the network. This is supplied as an offset or series of offsets that specify the subset of the channels to be used from an image source. Python slice syntax can also be used:
 
 ##### Basic example
@@ -129,3 +104,29 @@ path_to_searh=/path/to/files
 channels=1-3
 ...
 ```
+
+## More Explicit Input Groups for Readers
+
+Currently, readers and reader groups are 'sort of' defined in the config file but there is a need for the application writer to correctly associate different inputs with a given reader. Adding a little verbosity to this part of the config should allow users and application writers to have more control over how inputs are combined into the datasets that are processed by NiftyNet.
+
+At the moment, the user can specify a named input group in the [APPLICATION] section of the config file in one of two ways
+This specifies a tuple of tensors associated with a reader.
+```
+[APPLICATION]
+images = image_t1, image_fl
+```
+This specifies a tensor with multiple channels
+```
+[APPLICATION]
+images = [image_t1, image_fl]
+```
+
+We can map inputs to tensors in more sophisticated ways, but to do so requires a more explicit representation of input groups that are more configurable.
+
+### Proposed feature points
+* The user can treat input groups interchangeably with inputs
+* The user can explicitly specify sampling / partitioning to be shared between inputs
+* The user can create an input group by concatenating inputs
+
+### Proposed changes
+
