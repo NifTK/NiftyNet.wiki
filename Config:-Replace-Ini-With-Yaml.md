@@ -10,6 +10,9 @@ Protobuf was also considered but no implementation appears to have been done.
 
 The branch for this work on github is [168-migrate-configuration-files-to-yaml](https://github.com/NifTK/NiftyNet/tree/168-migrate-configuration-files-to-yaml).
 
+## Automatic support of json and yaml through config code
 
+There isn't really a strong reason why we can't support json, given support for yaml. They both have parsers that convert between a file and a python dictionary, so whatever we choose to support in terms of yaml nesting should also be expressible in json.
+Json configs would be useful in the case that niftynet is being run in inference mode and takes json arguments from the query, potentially
 
 
