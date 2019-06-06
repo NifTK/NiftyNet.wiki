@@ -38,7 +38,7 @@ window_sampling = uniform
 </code></pre>
 
 #### After
-```
+<pre><code>
 [T1]
 path_to_search = ./path/to/some/t1s
 filename_contains = T1
@@ -47,14 +47,14 @@ spatial_window_size = (96, 96, 96)
 pixdim = (1.0, 1.0, 1.0)
 axcodes=(A, R, S)
 interp_order = 3
-histogram_ref_file = ./path/to/histograms.txt
-norm_type = percentile
-cutoff = (0.01, 0.99)
-normalisation = True
-whitening = True
-normalise_foreground_only=True
-foreground_type = otsu_plus
-multimod_foreground_type = and
+<b>histogram_ref_file = ./path/to/<i>t1_histogram.txt</i></b>
+<b>norm_type = percentile</b>
+<b>cutoff = (0.01, 0.99)</b>
+<b>normalisation = True</b>
+<b>whitening = True</b>
+<b>normalise_foreground_only=True</b>
+<b>foreground_type = otsu_plus</b>
+<b>multimod_foreground_type = and</b>
 
 [NETWORK]
 name = unet
@@ -65,4 +65,4 @@ reg_type = L2
 volume_padding_size = 44
 queue_length = 128
 window_sampling = uniform
-```
+</code></pre>
