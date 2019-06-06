@@ -8,8 +8,7 @@ There is an assumption at present that the pre-processing fields are applied con
 This approach is fine for network types that have a single set of inputs and a single set of labels, for example, but doesn't cover the possibility that a user's overall dataset is composed of a number of discreet sub-datasets, which are not necessarily consistent in the processing that needs to be performed. As such, it makes sense that the input preprocessing flags currently defined in NETWORK would be better associated with each input.
 
 #### Before
-<pre><code>
-[T1]
+<pre><code>[T1]
 path_to_search = ./path/to/some/t1s
 filename_contains = T1
 filename_not_contains =
@@ -38,8 +37,7 @@ window_sampling = uniform
 </code></pre>
 
 #### After
-<pre><code>
-[T1]
+<pre><code>[T1]
 path_to_search = ./path/to/some/t1s
 filename_contains = T1
 filename_not_contains =
