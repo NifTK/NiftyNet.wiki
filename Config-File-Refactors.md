@@ -1,5 +1,6 @@
 As a result of the June 19 Hackathon, a number of potential changes to the config file have been identified and should be considered for implementation:
 * Move preprocessing fields from 'NETWORK' to each 'Input' section
+* More explicit input groups for readers
 
 
 ## Move Preprocessing Fields from 'NETWORK' to each 'Input' section
@@ -64,3 +65,11 @@ volume_padding_size = 44
 queue_length = 128
 window_sampling = uniform
 </code></pre>
+
+The benefit to such an approach is that one can have a dataset composed of a mixture of un-preprocessed and preprocessed data and have them handled by different readers with different preprocessing steps. This is currently not possible.
+
+
+## More Explicit Input Groups for Readers
+
+Currently, readers and reader groups are 'sort of' defined in the config file but there is a need for the application writer to correctly associate different inputs with a given reader. Adding a little verbosity to this part of the config should allow users and application writers to have more control over how inputs are combined into the datasets that are processed by NiftyNet.
+
