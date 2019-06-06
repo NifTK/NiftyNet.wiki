@@ -93,7 +93,7 @@ channels=0,2,3
 <pre><code>
 [image_mris]
 path_to_search=/path/to/files
-<i><font color="gray">#get channels 1,2 & 3</font></i>
+<i><p style="color:gray">#get channels 1,2 & 3</p></i>
 channels=1:4
 ...
 <code></pre>
