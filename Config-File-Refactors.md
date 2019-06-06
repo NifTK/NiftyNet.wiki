@@ -96,5 +96,36 @@ We can map inputs to tensors in more sophisticated ways, but to do so requires a
 ### Proposed changes
 
 #### Add channel field to [image]
-Add a channel field that specifies that the user is only interested in specific channels from an image
-A
+Add a channel field that specifies that the user is only interested in specific channels from an image. This allows a user to avoid preprocessing steps on data that will not be used in the network. This is supplied as an offset or series of offsets that specify the subset of the channels to be used from an image source. Python slice syntax can also be used:
+
+##### Basic example
+```
+[image_t1]
+path_to_search=/path/to/files
+channels=0
+...
+```
+
+##### Multiple channels example
+```
+[image_mris]
+path_to_search=/path/to/files
+channels=0,2,3
+...
+```
+
+##### Slice syntax example
+```
+[image_mris]
+path_to_search=/path/to/files
+#get channels 1,2 & 3
+channels=1:4
+...
+```
+This is slightly more problematic for non programmers. Slice syntax is exclusive for the upper bound. We may which to provide a kinder format such as:
+```
+[image_mris]
+path_to_searh=/path/to/files
+channels=1-3
+...
+```
