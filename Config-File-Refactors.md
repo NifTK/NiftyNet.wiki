@@ -1,6 +1,6 @@
 As a result of the June 19 Hackathon, a number of potential changes to the config file have been identified and should be considered for implementation:
 * Move preprocessing fields from 'NETWORK' to each 'Input' section
-* [Add 'channel' keyword to inputs](## add 'channel' keyword to inputs)
+* [Add 'channel' keyword to inputs](## add channel keyword to inputs)
 * More explicit input groups for readers
 
 
