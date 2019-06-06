@@ -1,7 +1,7 @@
 As a result of the June 19 Hackathon, a number of potential changes to the config file have been identified and should be considered for implementation:
 * Move preprocessing fields from 'NETWORK' to each 'Input' section
 * [Add 'channel' keyword to inputs](#add-channel-keyword-to-inputs)
-* More explicit input groups for readers
+* [Explicit input groups](#explicit-input-groups)
 
 
 ## Move Preprocessing Fields from 'NETWORK' to each 'Input' section
@@ -105,7 +105,7 @@ channels=1-3
 ...
 ```
 
-## More Explicit Input Groups for Readers
+## Explicit Input Groups
 
 Currently, readers and reader groups are 'sort of' defined in the config file but there is a need for the application writer to correctly associate different inputs with a given reader. Adding a little verbosity to this part of the config should allow users and application writers to have more control over how inputs are combined into the datasets that are processed by NiftyNet.
 
