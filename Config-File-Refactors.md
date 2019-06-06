@@ -1,6 +1,6 @@
 As a result of the June 19 Hackathon, a number of potential changes to the config file have been identified and should be considered for implementation:
 * Move preprocessing fields from 'NETWORK' to each 'Input' section
-* Add 'channel' keyword to inputs
+* [Add 'channel' keyword to inputs](## Add 'channel' keyword to inputs)
 * More explicit input groups for readers
 
 
@@ -70,7 +70,7 @@ window_sampling = uniform
 The benefit to such an approach is that one can have a dataset composed of a mixture of un-preprocessed and preprocessed data and have them handled by different readers with different preprocessing steps. This is currently not possible.
 
 
-## Add channel field to [image]
+## Add 'channel' keyword to inputs
 Add a channel field that specifies that the user is only interested in specific channels from an image. This allows a user to avoid preprocessing steps on data that will not be used in the network. This is supplied as an offset or series of offsets that specify the subset of the channels to be used from an image source. Python slice syntax can also be used:
 
 ##### Basic example
