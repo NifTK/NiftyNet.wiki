@@ -90,13 +90,13 @@ channels=0,2,3
 ```
 
 ##### Slice syntax example
-```
+<pre><code>
 [image_mris]
 path_to_search=/path/to/files
-#get channels 1,2 & 3
+<i><font color="grey">#get channels 1,2 & 3</font></i>
 channels=1:4
 ...
-```
+<code></pre>
 This is slightly more problematic for non programmers. Slice syntax is exclusive for the upper bound. We may which to provide a kinder format such as:
 ```
 [image_mris]
