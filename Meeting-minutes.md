@@ -32,4 +32,6 @@
 
 [10th-may-2019](https://github.com/NifTK/NiftyNet/wiki/NiftyNet-Dev-Meeting---10th-May-2019)
 
-[Hackathon! 4th-6th-jun-2019](https://github.com/NifTK/NiftyNet/wiki/Hackathon_04-06-19_to_06-06-19)
+[Hackathon! 4th-6th-june-2019](https://github.com/NifTK/NiftyNet/wiki/Hackathon_04-06-19_to_06-06-19)
+
+[5th-july-2019](https://github.com/NifTK/NiftyNet/wiki/NiftyNet-Dev-Meeting---5th-July-2019)
