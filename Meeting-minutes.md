@@ -36,4 +36,6 @@
 
 [5th-july-2019](https://github.com/NifTK/NiftyNet/wiki/NiftyNet-Dev-Meeting---5th-July-2019)
 
-[2nd-august-2019](https://github.com/NifTK/NiftyNet/wiki/NiftyNet-Dev-Meeting---2nd-August-2019)     
+[2nd-august-2019](https://github.com/NifTK/NiftyNet/wiki/NiftyNet-Dev-Meeting---2nd-August-2019)
+
+[5th-september-2019](https://github.com/NifTK/NiftyNet/wiki/NiftyNet-Dev-Meeting---5th-September-2019)    
